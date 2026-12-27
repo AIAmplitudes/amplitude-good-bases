@@ -1,7 +1,7 @@
 # Frontspace and backspace bases for the three-point form factors of tr φ² and tr φ³
 
-The folder `reference/` contains the bases used in the paper
-*Building Better Bases for the Amplitude Bootstrap*, arXiv:XXXX.XXXXX.
+The folder `Reference/` contains the bases used in the paper
+*Building Better Bases for the Amplitude Bootstrap*, [arXiv:2612.29851](https://arxiv.org/abs/2612.29851).
 The spaces, the relations and the quantities listed in the file headers are
 defined there.
 
@@ -23,7 +23,7 @@ between the three spaces, so all five files can be read in the same session.
 
 ## Format and notation
 
-The files are plain-text Maple input (`read "reference/front_wt1-6":`).
+The files are plain-text Maple input (`read "Reference/front_wt1-6":`).
 
 - `a, b, c, d, e, f` are the letters of the symbol alphabet.
 - `SB(x1,...,xw)` is the coefficient of the string `x1...xw` at the front of
@@ -54,6 +54,6 @@ Below, `X` is one of the prefixes and `w` a weight.
 Example:
 
 ```
-read "reference/front_wt1-6":
+read "Reference/front_wt1-6":
 project2basis_fs2(SB(c,b,a));     # returns SB(b,c,a)
 ```

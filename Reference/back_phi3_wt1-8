@@ -2,7 +2,7 @@
 # tr phi^3 backspace summary table                               #
 # --- try to maximize zero strings using the I_abc metric.       #
 ##################################################################
-# Paper: arXiv:XXXX.XXXXX
+# Paper: arXiv:2612.29851
 # Weights 1-8; they are saturated.
 #
 # Uniform definition of the full relations:
